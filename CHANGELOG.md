@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 - 2023-01-24
+
+- Fix price showing HTML entities in the message
+
 ## 1.0.2 - 2022-12-10
 
 - Tested with WordPress 6.1
