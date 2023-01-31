@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 - 2023-01-31
+
+- Strip non-digits from the phone number
+
 ## 1.0.3 - 2023-01-24
 
 - Fix price showing HTML entities in the message
