@@ -31,7 +31,7 @@ Let customers send their order straight to your WhatsApp. This is popular with s
 ## Requirements
 
 - Requires: WordPress 5.8+, WooCommerce 6.0+, PHP 7.4+
-- Tested up to: WordPress 6.1
+- Tested up to: WordPress 6.2
 
 ## License
 

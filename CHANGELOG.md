@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 - 2023-04-21
+
+- Tested with WordPress 6.2
+
 ## 1.0.4 - 2023-01-31
 
 - Strip non-digits from the phone number
