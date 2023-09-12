@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2023-09-12
+
+- Tested with WordPress 6.3
+
 ## 1.1.0 - 2023-06-02
 
 - Add cart button listing all items and total
