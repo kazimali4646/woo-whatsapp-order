@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 - 2023-09-18
+
+- Add {sku} placeholder
+
 ## 1.1.1 - 2023-09-12
 
 - Tested with WordPress 6.3
