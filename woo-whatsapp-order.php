@@ -2,7 +2,7 @@
 /**
  * Plugin Name:          Woo WhatsApp Order
  * Description:          Adds an "Order on WhatsApp" button to WooCommerce products and the cart, with the order details prefilled.
- * Version:              1.1.3
+ * Version:              1.2.0
  * Requires at least:    5.8
  * Requires PHP:         7.4
  * WC requires at least: 6.0
@@ -13,7 +13,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WWO_VERSION', '1.1.3' );
+define( 'WWO_VERSION', '1.2.0' );
 
 add_action( 'plugins_loaded', function () {
 	if ( ! class_exists( 'WooCommerce' ) ) {

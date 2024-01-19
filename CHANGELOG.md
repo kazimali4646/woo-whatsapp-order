@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 - 2024-01-19
+
+- Declare HPOS compatibility
+
 ## 1.1.3 - 2023-11-27
 
 - Tested with WordPress 6.4
